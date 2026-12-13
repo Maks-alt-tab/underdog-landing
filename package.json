@@ -1,0 +1,16 @@
+{
+  "name": "underdog-landing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Лендинг клуба смешанных единоборств UNDERDOG (Екатеринбург) с записью на тренировку и отправкой заявок в Telegram",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "serve": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["landing", "mma", "telegram", "ekaterinburg"],
+  "license": "MIT"
+}

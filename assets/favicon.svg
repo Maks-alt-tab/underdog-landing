@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Underdog">
+  <rect width="64" height="64" rx="10" fill="#0B0B0D"/>
+  <path d="M19.6 6.6h24.8L57.4 19.6v24.8L44.4 57.4H19.6L6.6 44.4V19.6Z"
+        fill="none" stroke="#E0312A" stroke-width="3"/>
+  <path d="M21 16h5.8v20.6h10.4V16H43v22.6L32 48 21 38.6Z" fill="#EDE9E2"/>
+  <path d="M15.2 30.4h4.6L47.4 13.6h-4.6Z" fill="#E0312A"/>
+</svg>

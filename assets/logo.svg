@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 96" width="440" height="96" role="img" aria-label="Underdog — клуб смешанных единоборств">
+  <g>
+    <path d="M22.6 12.6h32.8L71.4 28.6v32.8L55.4 77.4H22.6L6.6 61.4V28.6Z"
+          fill="none" stroke="#E0312A" stroke-width="3.4"/>
+    <path d="M24 24h7.4v26.4h13.2V24H52v29L39 63.6 24 53Z" fill="#EDE9E2"/>
+    <path d="M17.6 42.4h5.8L55.4 18.4h-5.8Z" fill="#E0312A"/>
+  </g>
+  <text x="92" y="47" fill="#EDE9E2" font-family="Oswald, 'Arial Narrow', Arial, sans-serif"
+        font-size="34" font-weight="700" letter-spacing="4">UNDERDOG</text>
+  <text x="94" y="68" fill="#8C8880" font-family="Inter, Arial, sans-serif"
+        font-size="11" letter-spacing="4.6">MMA CLUB · EKB</text>
+</svg>
